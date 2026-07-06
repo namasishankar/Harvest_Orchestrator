@@ -1,0 +1,24 @@
+[project]
+name = "harvest-orchestrator"
+version = "0.1.0"
+description = "Agentic AI system for autonomous vertical farming (Harvest Orchestrator) — Phase 0 simulation with MCP servers"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.2.0",
+    "pydantic>=2.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "anyio>=4.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.uv]
+package = false
